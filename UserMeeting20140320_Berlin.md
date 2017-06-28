@@ -2,11 +2,10 @@
 20.03.2014 FOSSGIS conference, Berlin
 
 # Location
+At http://www.fossgis.de/konferenz/2014/
+* see http://www.fossgis.de/wiki/2014/Sprints_und_BOFs for more information.
 
-*​ http://www.fossgis.de/konferenz/2014/
-* http://www.fossgis.de/wiki/2014/Sprints_und_BOFs
-
-#Agenda
+# Agenda
 
 * What for is the deegree security proxy?
 * Who is using the deegree security proxy?
