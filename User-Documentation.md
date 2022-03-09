@@ -12,9 +12,9 @@ deegree security proxy is distributed under the GNU Affero General Public Licens
 
 Permission is granted to copy and distribute this document and / or modify it under the terms of the GNU Free Documentation License, Version 1.3 or any later version, published by the Free Software Foundation; without immutable Sections with no front cover texts and no back cover texts. The license is available from http://www.gnu.org/licenses/fdl-1.3. 
 
-© Copyright 2014-2021 lat/lon - Gesellschaft für raumbezogene Informationssysteme mbH
+© Copyright 2014-2022 lat/lon - Gesellschaft für raumbezogene Informationssysteme mbH
 info@lat-lon.de http://www.lat-lon.de/
-Aennchenstraße 19, D-53177 Bonn, Germany
+Im Ellig 1, 53343 Wachtberg, Germany
  
 # Features
 
